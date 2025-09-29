@@ -1,0 +1,38 @@
+html body {
+    background-color: rgb(237, 235, 223);
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 25px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.btn {
+    background-color: rgb(112, 120, 130) !important;
+}
+
+.narrow {
+    max-width: 800px !important;
+    margin: 0 auto !important;
+}
+
+.footer {
+    font-family:"Montserrat", sans-serif;
+    font-weight: 300;
+    margin-top: 0px;
+    letter-spacing: 5px;
+    bottom: 0;
+	vertical-align: middle;
+	position: fixed;
+	width: 100%;
+	padding: 10px;
+	text-align: center;
+	height: 45px;
+    background-color: #B2B4B3;
+}
+
+.footer a {
+    font-family:"Montserrat", sans-serif;
+    font-weight: 300;
+    color: rgb(48, 45, 42) !important;
+    text-decoration: none !important;
+}
